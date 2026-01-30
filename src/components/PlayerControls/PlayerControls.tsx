@@ -28,7 +28,7 @@ export function PlayerControls() {
             aria-label="Previous track"
           >
             <svg viewBox="0 0 24 24" fill="currentColor">
-              <path d="M6 6h2v12H6zm3.5 6l8.5 6V6z" />
+              <path d="M6 6h2v12H6zm12 0l-9 6 9 6V6z" />
             </svg>
           </button>
 
@@ -41,7 +41,7 @@ export function PlayerControls() {
             aria-label="Next track"
           >
             <svg viewBox="0 0 24 24" fill="currentColor">
-              <path d="M16 18h2V6h-2zm-11-6l8.5-6v12z" />
+              <path d="M16 6h2v12h-2zM6 18l9-6-9-6v12z" />
             </svg>
           </button>
         </div>
