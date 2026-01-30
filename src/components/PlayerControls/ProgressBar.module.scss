@@ -1,0 +1,84 @@
+@import '../../styles/variables.scss';
+
+// ═══════════════════════════════════════════════════════════════════════════
+// Progress Bar - Minimal, precise
+// ═══════════════════════════════════════════════════════════════════════════
+
+.progressBar {
+  position: relative;
+  width: 100%;
+  padding: $spacing-md 0;
+  cursor: pointer;
+  user-select: none;
+
+  &.dragging {
+    cursor: grabbing;
+  }
+}
+
+.track {
+  position: relative;
+  width: 100%;
+  height: 3px;
+  background: $gray-200;
+  border-radius: 2px;
+  overflow: visible;
+  transition: height $transition-fast;
+
+  .progressBar:hover & {
+    height: 4px;
+  }
+}
+
+.progress {
+  position: relative;
+  height: 100%;
+  background: $gray-900;
+  border-radius: 2px;
+  transition: width 0.1s linear;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.handle {
+  width: 12px;
+  height: 12px;
+  background: $gray-900;
+  border-radius: 50%;
+  box-shadow: $shadow-md;
+  opacity: 0;
+  transition: opacity $transition-fast;
+  transform: translateX(50%);
+
+  .progressBar:hover &,
+  .progressBar.dragging & {
+    opacity: 1;
+  }
+}
+
+.tooltip {
+  position: absolute;
+  bottom: 100%;
+  transform: translateX(-50%);
+  padding: 6px 10px;
+  background: $gray-900;
+  color: $white;
+  font-size: 0.75rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  border-radius: $radius-sm;
+  white-space: nowrap;
+  pointer-events: none;
+  margin-bottom: $spacing-sm;
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 4px solid transparent;
+    border-top-color: $gray-900;
+  }
+}

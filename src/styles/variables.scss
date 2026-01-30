@@ -1,0 +1,105 @@
+// ═══════════════════════════════════════════════════════════════════════════
+// Apple-Inspired Minimalist Design System - Light Theme
+// Ultra-refined light aesthetic with precision typography
+// ═══════════════════════════════════════════════════════════════════════════
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Core Palette - Pure whites and refined grays
+// ─────────────────────────────────────────────────────────────────────────────
+$white: #ffffff;
+$white-surface: #fafafa;
+$white-elevated: #f5f5f7;
+
+$gray-50: #fbfbfd;
+$gray-100: #f5f5f7;
+$gray-200: #e8e8ed;
+$gray-300: #d2d2d7;
+$gray-400: #aeaeb2;
+$gray-500: #86868b;
+$gray-600: #6e6e73;
+$gray-700: #515154;
+$gray-800: #3a3a3c;
+$gray-900: #1d1d1f;
+
+$black: #000000;
+$black-soft: rgba(0, 0, 0, 0.88);
+$black-muted: rgba(0, 0, 0, 0.5);
+$black-subtle: rgba(0, 0, 0, 0.08);
+$black-ghost: rgba(0, 0, 0, 0.04);
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Legacy mappings (for compatibility)
+// ─────────────────────────────────────────────────────────────────────────────
+$turntable-base: $gray-100;
+$vinyl-black: $gray-900;
+$label-red: $gray-700;
+$tone-arm-gradient: linear-gradient(135deg, $gray-300, $gray-400);
+$button-gray: $gray-200;
+$active-green: $black;
+$background-dark: $white;
+
+$text-primary: $black-soft;
+$text-secondary: $gray-500;
+$divider: $gray-200;
+$error-red: #ff3b30;
+$warning-orange: #ff9500;
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Dimensions - Generous proportions
+// ─────────────────────────────────────────────────────────────────────────────
+$turntable-size: 520px;
+$vinyl-size: 340px;
+$label-size: 90px;
+$tone-arm-length: 220px;
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Responsive Breakpoints
+// ─────────────────────────────────────────────────────────────────────────────
+$breakpoint-mobile: 768px;
+$breakpoint-tablet: 1024px;
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Spacing - Apple's 8pt grid with generous breathing room
+// ─────────────────────────────────────────────────────────────────────────────
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 40px;
+$spacing-xxl: 64px;
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Border Radius - Subtle curves
+// ─────────────────────────────────────────────────────────────────────────────
+$radius-sm: 6px;
+$radius-md: 12px;
+$radius-lg: 20px;
+$radius-xl: 28px;
+$radius-circle: 50%;
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Shadows - Soft, barely perceptible depth
+// ─────────────────────────────────────────────────────────────────────────────
+$shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+$shadow-md: 0 2px 8px rgba(0, 0, 0, 0.06);
+$shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.08);
+$shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.12);
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Transitions - Smooth, refined motion
+// ─────────────────────────────────────────────────────────────────────────────
+$ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+$ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+$ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+$transition-fast: 0.15s $ease-out-quart;
+$transition-normal: 0.3s $ease-out-expo;
+$transition-slow: 0.5s $ease-out-expo;
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Z-index layers
+// ─────────────────────────────────────────────────────────────────────────────
+$z-base: 1;
+$z-dropdown: 100;
+$z-modal: 1000;
+$z-tooltip: 10000;

@@ -1,0 +1,118 @@
+@import '../../styles/variables.scss';
+
+// ═══════════════════════════════════════════════════════════════════════════
+// File Uploader - Minimal dropzone
+// ═══════════════════════════════════════════════════════════════════════════
+
+.container {
+  width: 100%;
+}
+
+.dropzone {
+  width: 100%;
+  padding: $spacing-xl;
+  border: 1px dashed $gray-300;
+  border-radius: $radius-lg;
+  background: transparent;
+  cursor: pointer;
+  transition: all $transition-normal;
+
+  &:hover {
+    border-color: $gray-400;
+    background: $black-ghost;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $gray-400;
+    outline-offset: 2px;
+  }
+
+  &.dragging {
+    border-color: $gray-900;
+    border-style: solid;
+    background: $gray-50;
+  }
+
+  &.processing {
+    pointer-events: none;
+    opacity: 0.6;
+  }
+}
+
+.fileInput {
+  display: none;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $spacing-sm;
+  text-align: center;
+}
+
+.icon {
+  width: 32px;
+  height: 32px;
+  color: $gray-400;
+  margin-bottom: $spacing-xs;
+}
+
+.spinner {
+  width: 32px;
+  height: 32px;
+  border: 2px solid $gray-200;
+  border-top-color: $gray-900;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.primary {
+  font-size: 0.9375rem;
+  font-weight: 400;
+  color: $text-primary;
+  margin: 0;
+}
+
+.secondary {
+  font-size: 0.8125rem;
+  color: $gray-400;
+  margin: 0;
+}
+
+.hint {
+  font-size: 0.75rem;
+  color: $gray-400;
+  margin: $spacing-sm 0 0;
+}
+
+.error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: $spacing-md;
+  padding: $spacing-md;
+  background: rgba(255, 59, 48, 0.06);
+  border: 1px solid rgba(255, 59, 48, 0.2);
+  border-radius: $radius-md;
+  color: $error-red;
+  font-size: 0.8125rem;
+
+  button {
+    color: $error-red;
+    font-size: 1.25rem;
+    line-height: 1;
+    padding: 0 $spacing-sm;
+    transition: opacity $transition-fast;
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+}

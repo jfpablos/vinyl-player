@@ -1,0 +1,51 @@
+@import '../../styles/variables.scss';
+
+// ═══════════════════════════════════════════════════════════════════════════
+// Turntable Player Layout - Generous spacing, clean grid
+// ═══════════════════════════════════════════════════════════════════════════
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $spacing-xxl;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+
+  @media (max-width: $breakpoint-tablet) {
+    grid-template-columns: 1fr;
+    gap: $spacing-xl;
+    max-width: 600px;
+  }
+}
+
+.turntableSection {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xl;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.controls {
+  width: 100%;
+  max-width: 520px;
+}
+
+.playlistSection {
+  display: flex;
+  flex-direction: column;
+  min-height: 480px;
+  max-height: 640px;
+
+  @media (max-width: $breakpoint-tablet) {
+    min-height: 360px;
+    max-height: 480px;
+  }
+
+  @media (max-width: $breakpoint-mobile) {
+    min-height: 280px;
+    max-height: 400px;
+  }
+}

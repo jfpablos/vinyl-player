@@ -1,0 +1,66 @@
+@import '../../styles/variables.scss';
+
+// ═══════════════════════════════════════════════════════════════════════════
+// Error Notification - Minimal, unobtrusive
+// ═══════════════════════════════════════════════════════════════════════════
+
+.notification {
+  position: fixed;
+  top: $spacing-lg;
+  right: $spacing-lg;
+  left: $spacing-lg;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: $spacing-md $spacing-lg;
+  background: $white;
+  border: 1px solid rgba(255, 59, 48, 0.2);
+  border-radius: $radius-lg;
+  box-shadow: $shadow-xl;
+  z-index: $z-modal;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-md;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+  flex: 1;
+  color: $error-red;
+
+  svg {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+  }
+
+  span {
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: $text-primary;
+  }
+}
+
+button {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: $gray-400;
+  border-radius: $radius-sm;
+  transition: all $transition-fast;
+
+  &:hover {
+    color: $text-primary;
+    background: $black-ghost;
+  }
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+}

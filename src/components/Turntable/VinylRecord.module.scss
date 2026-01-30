@@ -1,0 +1,99 @@
+@import '../../styles/variables.scss';
+
+// ═══════════════════════════════════════════════════════════════════════════
+// Vinyl Record - Dark disc on light background
+// ═══════════════════════════════════════════════════════════════════════════
+
+.vinyl {
+  position: relative;
+  width: $vinyl-size;
+  height: $vinyl-size;
+  background: $gray-900;
+  border-radius: 50%;
+  box-shadow:
+    0 4px 24px rgba(0, 0, 0, 0.15),
+    0 12px 48px rgba(0, 0, 0, 0.1);
+  will-change: transform;
+
+  // Subtle shine on edge
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.12) 0%,
+      transparent 50%,
+      transparent 100%
+    );
+    pointer-events: none;
+  }
+}
+
+.grooves {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.groove {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: $label-size;
+  height: $label-size;
+  background: $gray-100;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    inset 0 0 0 1px $black-ghost,
+    inset 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.labelText {
+  text-align: center;
+  user-select: none;
+}
+
+.labelTitle {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: $gray-500;
+  text-transform: uppercase;
+}
+
+.labelSubtitle {
+  display: none;
+}
+
+.centerHole {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 12px;
+  height: 12px;
+  background: $gray-900;
+  border-radius: 50%;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.4);
+}

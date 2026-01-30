@@ -1,0 +1,51 @@
+@import './styles/variables.scss';
+
+// ═══════════════════════════════════════════════════════════════════════════
+// App Layout - Pure white canvas
+// ═══════════════════════════════════════════════════════════════════════════
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: $white;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.app-header {
+  position: relative;
+  z-index: 1;
+  padding: $spacing-xxl $spacing-lg $spacing-xl;
+  text-align: center;
+
+  h1 {
+    font-size: 1.125rem;
+    font-weight: 500;
+    color: $gray-500;
+    margin: 0;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+
+    @media (max-width: $breakpoint-mobile) {
+      font-size: 0.875rem;
+      letter-spacing: 0.1em;
+    }
+  }
+}
+
+.app-main {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 0 $spacing-xl $spacing-xxl;
+  width: 100%;
+
+  @media (max-width: $breakpoint-mobile) {
+    padding: 0 $spacing-md $spacing-xl;
+    align-items: flex-start;
+  }
+}

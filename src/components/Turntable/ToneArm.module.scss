@@ -1,0 +1,97 @@
+@import '../../styles/variables.scss';
+
+// ═══════════════════════════════════════════════════════════════════════════
+// Tone Arm - Refined light aesthetic
+// ═══════════════════════════════════════════════════════════════════════════
+
+.toneArmContainer {
+  position: absolute;
+  top: 28%;
+  right: 10%;
+  width: $tone-arm-length;
+  height: 44px;
+  transform-origin: calc(100% - 18px) center;
+  will-change: transform;
+  z-index: 10;
+}
+
+.pivot {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  background: $gray-200;
+  border-radius: 50%;
+  box-shadow:
+    $shadow-md,
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  z-index: 2;
+}
+
+.pivotTop {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 16px;
+  height: 16px;
+  background: $gray-300;
+  border-radius: 50%;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.arm {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: calc(100% - 18px);
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.armBody {
+  flex: 1;
+  height: 6px;
+  background: linear-gradient(180deg, $gray-200, $gray-300);
+  border-radius: 3px;
+  box-shadow:
+    $shadow-sm,
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  position: relative;
+}
+
+.headshell {
+  width: 24px;
+  height: 16px;
+  background: $gray-300;
+  border-radius: 2px;
+  box-shadow: $shadow-sm;
+  position: relative;
+  margin-left: -1px;
+}
+
+.cartridge {
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 10px;
+  height: 10px;
+  background: $gray-700;
+  border-radius: 1px;
+  box-shadow: $shadow-sm;
+}
+
+.needle {
+  position: absolute;
+  bottom: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 8px;
+  background: $gray-500;
+}

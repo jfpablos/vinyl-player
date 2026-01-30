@@ -1,0 +1,30 @@
+@import '../../styles/variables.scss';
+
+// ═══════════════════════════════════════════════════════════════════════════
+// Turntable Container - Clean, minimal
+// ═══════════════════════════════════════════════════════════════════════════
+
+.turntable {
+  position: relative;
+  width: $turntable-size;
+  height: $turntable-size;
+  max-width: 90vmin;
+  max-height: 90vmin;
+  aspect-ratio: 1;
+
+  @media (max-width: $breakpoint-mobile) {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.platter {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+}
